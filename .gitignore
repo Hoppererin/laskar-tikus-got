@@ -1,0 +1,9 @@
+node_modules/
+.venv/
+out/
+*.mp4
+*.wav
+*.mp3
+.env
+*keystore*
+*private*.json

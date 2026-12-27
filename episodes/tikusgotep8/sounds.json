@@ -1,0 +1,87 @@
+[
+ {
+  "t": 0,
+  "type": "bell_pop",
+  "gain": -6
+ },
+ {
+  "t": 3.1,
+  "type": "whoosh_quick",
+  "gain": -6
+ },
+ {
+  "t": 15.5,
+  "type": "pop_b",
+  "gain": -6
+ },
+ {
+  "t": 18.533333333333335,
+  "type": "whoosh_air",
+  "gain": -7
+ },
+ {
+  "t": 28.933333333333334,
+  "type": "bell_pop",
+  "gain": -7
+ },
+ {
+  "t": 34.93333333333333,
+  "type": "pop_soft",
+  "gain": -5
+ },
+ {
+  "t": 38.333333333333336,
+  "type": "click",
+  "gain": -4
+ },
+ {
+  "t": 40.9,
+  "type": "riser",
+  "gain": -9
+ },
+ {
+  "t": 44.8,
+  "type": "pop_c",
+  "gain": -3
+ },
+ {
+  "t": 47.7,
+  "type": "whoosh_quick",
+  "gain": -6
+ },
+ {
+  "t": 51.266666666666666,
+  "type": "riser_fear",
+  "gain": -11
+ },
+ {
+  "t": 60.93333333333333,
+  "type": "bell_pop",
+  "gain": -7
+ },
+ {
+  "t": 67.2,
+  "type": "pop_b",
+  "gain": -6
+ },
+ {
+  "t": 70.33333333333333,
+  "type": "whoosh_quick",
+  "gain": -6
+ },
+ {
+  "t": 73.46666666666667,
+  "type": "riser_fear",
+  "gain": -10
+ },
+ {
+  "t": 83.43333333333334,
+  "type": "click",
+  "gain": -6
+ },
+ {
+  "t": 85.5,
+  "type": "bell_pop",
+  "gain": -6
+ }
+]
